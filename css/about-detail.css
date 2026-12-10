@@ -633,7 +633,11 @@
 }
 
 @media (max-width: 600px) {
- .about-profile-visual {
+  /* .about-profile-content {
+    padding-top: 0;
+    margin-top: -80px;
+  } */
+.about-profile-visual {
   min-height: 600px;
 }
 
@@ -647,5 +651,4 @@
   padding-top: 0;
   margin-top: 0;
 }
-
 }

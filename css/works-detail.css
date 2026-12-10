@@ -163,14 +163,13 @@
 
 #works-scroll {
   width: 100%;
-  padding: clamp(50px, 7vw, 80px) 0;
+  padding: clamp(10px, 7vw, 80px) 0;
   background-color: #fff;
   margin-top: 120px;
 }
 
 .portfolio-preview-window {
   width: 100%;
-  /* height: clamp(330px, 45vw, 620px); */
   aspect-ratio: 1513 / 730;
   overflow-y: auto;
   overflow-x: hidden;
@@ -442,15 +441,15 @@
     width: 40px;
   }
 
+  .portfolio-preview {
+    width: 90%;
+  }
+  
   .portfolio-img {
     width: 100%;
     border-radius: 8px;
   }
 
-    .portfolio-preview {
-    width: 90%;
-  }
-  
   .works-top-inner {
     width: 100%;
     margin: 0;
